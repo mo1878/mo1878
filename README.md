@@ -1,6 +1,6 @@
-<h3 align="center">Hey I'm Mo, A Fullstack Engineer</h3>
+<h3 align="center">Hey I'm Mo, A Senior Software Engineer</h3>
 
-<p align="center">I'm currently working as a Fullstack Engineer at a fintech startup. I'm passionate about taking ownership of end to end development of data intensive full stack applications, with comprehensive experience across the full stack (frontend, backend, data engineering and DevOps).</p>
+<p align="center">I'm currently working as a Senior Software Engineer at a fintech startup. I'm passionate about taking ownership of end to end development of data intensive full stack applications, with comprehensive experience across the full stack (frontend, backend, data engineering and DevOps).</p>
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=mo1878&label=Profile%20views&color=0e75b6&style=flat" alt="mo1878" /></p>
 
